@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="SinoAfri Trade — Sourcing, contrôle qualité et logistique entre la Chine et l'Afrique." />
+  <title>SinoAfri Trade — Sourcing &amp; Logistique Chine–Afrique</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">🌍</span>
+        <span class="brand-name">SinoAfri<span>Trade</span></span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Navigation principale">
+        <a href="#services" data-i18n="nav.services">Services</a>
+        <a href="#pricing" data-i18n="nav.pricing">Tarifs</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="header-controls">
+        <label class="sr-only" for="currencySelect" data-i18n="controls.currency">Devise</label>
+        <select id="currencySelect" class="control" aria-label="Devise">
+          <option value="XOF">FCFA</option>
+          <option value="USD">USD $</option>
+          <option value="CNY">RMB ¥</option>
+        </select>
+
+        <label class="sr-only" for="langSelect">Langue</label>
+        <select id="langSelect" class="control" aria-label="Langue / Language">
+          <option value="fr">FR</option>
+          <option value="en">EN</option>
+        </select>
+
+        <button id="themeToggle" class="control icon-btn" type="button" aria-label="Basculer le thème sombre / clair">🌙</button>
+        <button id="navToggle" class="control icon-btn nav-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== Hero ===== -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <p class="eyebrow" data-i18n="hero.eyebrow">Guangzhou · Yiwu · Abidjan · Dakar · Douala</p>
+        <h1 data-i18n="hero.title">Votre pont commercial entre la Chine et l’Afrique</h1>
+        <p class="lead" data-i18n="hero.subtitle">Sourcing, contrôle qualité, consolidation et fret maritime ou aérien — de l’usine chinoise jusqu’à votre entrepôt africain.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact" data-i18n="hero.cta1">Demander un devis</a>
+          <a class="btn btn-ghost" href="#services" data-i18n="hero.cta2">Découvrir nos services</a>
+        </div>
+        <dl class="hero-stats">
+          <div><dt>500+</dt><dd data-i18n="stats.s1">Conteneurs expédiés</dd></div>
+          <div><dt>12</dt><dd data-i18n="stats.s2">Pays desservis</dd></div>
+          <div><dt>98&nbsp;%</dt><dd data-i18n="stats.s3">Clients satisfaits</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ===== Services ===== -->
+    <section id="services" class="section">
+      <div class="container">
+        <h2 data-i18n="services.title">Nos services</h2>
+        <p class="section-sub" data-i18n="services.subtitle">Une chaîne complète, un seul interlocuteur.</p>
+        <div class="grid cards-4">
+          <article class="card">
+            <span class="card-icon" aria-hidden="true">🏭</span>
+            <h3 data-i18n="s1.title">Sourcing &amp; négociation</h3>
+            <p data-i18n="s1.desc">Identification d’usines fiables (Alibaba, 1688, Canton Fair), négociation des prix et des quantités minimales.</p>
+          </article>
+          <article class="card">
+            <span class="card-icon" aria-hidden="true">🔍</span>
+            <h3 data-i18n="s2.title">Contrôle qualité</h3>
+            <p data-i18n="s2.desc">Inspection avant expédition, rapports photo/vidéo et vérification de conformité à vos échantillons.</p>
+          </article>
+          <article class="card">
+            <span class="card-icon" aria-hidden="true">🚢</span>
+            <h3 data-i18n="s3.title">Fret maritime &amp; aérien</h3>
+            <p data-i18n="s3.desc">Groupage (LCL) ou conteneur complet (FCL), avec suivi de votre cargaison à chaque étape.</p>
+          </article>
+          <article class="card">
+            <span class="card-icon" aria-hidden="true">🛃</span>
+            <h3 data-i18n="s4.title">Dédouanement &amp; livraison</h3>
+            <p data-i18n="s4.desc">Formalités douanières, certificats et livraison finale jusqu’à votre entrepôt ou votre boutique.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Tarifs ===== -->
+    <section id="pricing" class="section section-alt">
+      <div class="container">
+        <h2 data-i18n="pricing.title">Tarifs indicatifs</h2>
+        <p class="section-sub" data-i18n="pricing.subtitle">Affichés instantanément dans la devise de votre choix.</p>
+        <div class="grid cards-3">
+          <article class="card">
+            <h3 data-i18n="p1.name">Groupage (LCL)</h3>
+            <p class="price"><span class="amount" data-price-usd="120">72 000 F CFA</span><span class="per" data-i18n="p1.per">/ m³</span></p>
+            <ul class="features">
+              <li data-i18n="p1.f1">Consolidation à Guangzhou</li>
+              <li data-i18n="p1.f2">Délai 35–45 jours</li>
+              <li data-i18n="p1.f3">Suivi en ligne</li>
+            </ul>
+            <a class="btn btn-ghost" href="#contact" data-i18n="pricing.cta">Choisir cette formule</a>
+          </article>
+          <article class="card">
+            <h3 data-i18n="p2.name">Conteneur 20′</h3>
+            <p class="price"><span class="amount" data-price-usd="1500">900 000 F CFA</span><span class="per" data-i18n="p2.per">/ conteneur</span></p>
+            <ul class="features">
+              <li data-i18n="p2.f1">Dédouanement inclus</li>
+              <li data-i18n="p2.f2">Délai 30–40 jours</li>
+              <li data-i18n="p2.f3">Assurance cargaison</li>
+            </ul>
+            <a class="btn btn-ghost" href="#contact" data-i18n="pricing.cta">Choisir cette formule</a>
+          </article>
+          <article class="card card-featured">
+            <h3 data-i18n="p3.name">Conteneur 40′ HQ</h3>
+            <p class="price"><span class="amount" data-price-usd="2400">1 440 000 F CFA</span><span class="per" data-i18n="p3.per">/ conteneur</span></p>
+            <ul class="features">
+              <li data-i18n="p3.f1">Priorité de chargement</li>
+              <li data-i18n="p3.f2">Délai 30–40 jours</li>
+              <li data-i18n="p3.f3">Livraison porte-à-porte</li>
+            </ul>
+            <a class="btn btn-primary" href="#contact" data-i18n="pricing.cta">Choisir cette formule</a>
+          </article>
+        </div>
+        <p class="pricing-note" data-i18n="pricing.note">Taux indicatifs : 1 USD ≈ 600 FCFA ≈ 7,2 RMB. Hors droits de douane et taxes locales.</p>
+      </div>
+    </section>
+
+    <!-- ===== Contact / Devis ===== -->
+    <section id="contact" class="section">
+      <div class="container contact-grid">
+        <div>
+          <h2 data-i18n="contact.title">Demander un devis</h2>
+          <p class="section-sub" data-i18n="contact.subtitle">Décrivez votre besoin : réponse sous 24 h ouvrées.</p>
+          <ul class="contact-list">
+            <li>📍 Guangzhou, Chine</li>
+            <li>📍 Abidjan, Côte d’Ivoire</li>
+            <li>✉️ contact@example.com</li>
+            <li>💬 WhatsApp : +86 000 0000 0000</li>
+          </ul>
+        </div>
+
+        <!-- data-mailto : remplacez par votre adresse réelle (aucune clé API requise) -->
+        <form id="quoteForm" data-mailto="contact@example.com">
+          <div class="field">
+            <label for="f-name" data-i18n="form.name">Nom complet</label>
+            <input id="f-name" name="name" type="text" required data-i18n-ph="form.name.ph" placeholder="Votre nom" />
+          </div>
+          <div class="field">
+            <label for="f-email" data-i18n="form.email">E-mail</label>
+            <input id="f-email" name="email" type="email" required data-i18n-ph="form.email.ph" placeholder="vous@exemple.com" />
+          </div>
+          <div class="field">
+            <label for="f-country" data-i18n="form.country">Pays de livraison</label>
+            <input id="f-country" name="country" type="text" required data-i18n-ph="form.country.ph" placeholder="Ex. : Côte d’Ivoire" />
+          </div>
+          <div class="field">
+            <label for="f-volume" data-i18n="form.volume">Volume estimé (m³ ou conteneurs)</label>
+            <input id="f-volume" name="volume" type="text" data-i18n-ph="form.volume.ph" placeholder="Ex. : 12 m³" />
+          </div>
+          <div class="field">
+            <label for="f-message" data-i18n="form.message">Votre besoin</label>
+            <textarea id="f-message" name="message" required data-i18n-ph="form.message.ph" placeholder="Décrivez les produits, quantités, délais…"></textarea>
+          </div>
+          <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+          <button class="btn btn-primary" type="submit" data-i18n="form.submit">Envoyer la demande</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> SinoAfri Trade — <span data-i18n="footer.text">Sourcing &amp; logistique Chine–Afrique.</span></p>
+      <a href="#top">↑ <span data-i18n="footer.top">Haut de page</span></a>
+    </div>
+  </footer>
+</body>
+</html>
